@@ -1,0 +1,54 @@
+
+*{
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+h3{
+    color: palevioletred;
+}
+h1{
+
+    color: rgb(255, 0, 0);
+
+}
+#login{
+    background-color: rgb(14, 171, 199);
+}
+#signup{
+    background-color: rgb(255, 0, 0);
+    color: white;
+} 
+#myid{
+    color: green;
+}
+/* decendent selector */
+.bom a{
+    color: yellow;
+}
+li a{
+    color: rgb(9, 31, 226);
+}
+nav ul li{
+    color: hotpink;
+}      
+p + h3{
+    text-decoration: underline;
+} 
+.upvote{
+    color: white;
+    background-color: green;
+}
+.upvote + button{
+    color: white;
+    background-color: blue;
+}
+input[type="text"]{
+    color: blue;
+}    
+input[type="password" ]{
+    color: brown;
+}   
+div input {
+    background-color: rgb(75, 211, 245);
+}
+        
